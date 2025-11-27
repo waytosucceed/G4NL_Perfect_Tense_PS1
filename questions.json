@@ -1,0 +1,164 @@
+{
+  "heading": "Perfect Tense",
+  "topics": [
+    {
+      "heading": "Perfect Tense",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "She _______ (finish) reading her favourite book.",
+    "options": [{ "text": "has finished" }, { "text": "have finished" }, { "text": "had finished" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "I _______ (see) that movie twice this month.",
+    "options": [{ "text": "has seen" }, { "text": "have seen" }, { "text": "had seen" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "By the time we reached the station, the train _______ (depart).",
+    "options": [{ "text": "had departed" }, { "text": "has departed" }, { "text": "will have departed" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "By next summer, they _______ (visit) three different countries.",
+    "options": [{ "text": "will have visited" }, { "text": "have visited" }, { "text": "will had visited" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "He _______ (complete) his homework before dinner yesterday.",
+    "options": [{ "text": "have completed" }, { "text": "had completed" }, { "text": "will have completed" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "We _______ (eat) all the cookies already.",
+    "options": [{ "text": "has eaten" }, { "text": "have eaten" }, { "text": "had eaten" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "By next week, I _______ (finish) my science project.",
+    "options": [{ "text": "will had finished" }, { "text": "has finished" }, { "text": "will have finished" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "She _______ (visit) the museum many times.",
+    "options": [{ "text": "have visited" }, { "text": "had visited" }, { "text": "has visited" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "By the time he arrived, we _______ (start) the game.",
+    "options": [{ "text": "has started" }, { "text": "had started" }, { "text": "will have started" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "They _______ (travel) to five cities so far this year.",
+    "options": [{ "text": "have travelled" }, { "text": "had travelled" }, { "text": "will have travelled" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Identify the tense: “She has cleaned her room.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the tense: “By the time we reached the station, the train had left.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the tense: “They have played football all afternoon.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the tense: “By next year, I will have learned to ride a bicycle.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the tense: “He had eaten dinner before his friends arrived.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the tense: “By the time she turns 12, she will have written her first story.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct sentence:",
+    "options": [
+      { "text": "I has seen that movie before." },
+      { "text": "I have seen that movie before." },
+      { "text": "I had seen that movie before." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Choose the correct sentence:",
+    "options": [
+      { "text": "They had completed the work before the bell rang." },
+      { "text": "They have completed the work before the bell rang." },
+      { "text": "They will have completed the work before the bell rang." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Choose the correct sentence:",
+    "options": [
+      { "text": "She will have finished her homework by evening." },
+      { "text": "She has finish her homework by evening." },
+      { "text": "She will has finished her homework by evening." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the tense: “We have never been to London.”",
+    "options": [{ "text": "Present perfect" }, { "text": "Past perfect" }, { "text": "Future perfect" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "The word glisten means:",
+    "options": [
+      { "text": "To grow quickly" },
+      { "text": "To get wet" },
+      { "text": "To shine or sparkle" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "Which of the following sentences uses accomplish correctly?",
+    "options": [
+      { "text": "She accomplished all her tasks before sunset." },
+      { "text": "She accomplished the rain yesterday." },
+      { "text": "She accomplished her book." }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
